@@ -1,0 +1,30 @@
+{
+    "EG": [
+        "Computer Science and Engineering (CSE)",
+        "Information and Communication Technology (ICT)",
+        "Textile Engineering (TE)",
+        "Mechanical Engineering (ME)"
+    ],
+    "LF": [
+        "Biotechnology and Genetic Engineering (BGE)",
+        "Biochemistry and Molecular Biology (BMB)",
+        "Environmental Science and Resource Management (ESRM)",
+        "Food Technology and Nutritional Science (FTNS)",
+        "Criminology and Police Science (CPS)",
+        "Pharmacy (PHARM)"
+    ],
+    "SC": [
+        "Physics (PHY)",
+        "Mathematics (MAT)",
+        "Chemistry (CHE)",
+        "Statistics (STAT)"
+    ],
+    "BBA": [
+        "Management (MGT)",
+        "Accounting (ACC)",
+        "Economics (ECO)"
+    ],
+    "AS": [
+        "English (ENG)"
+    ]
+}

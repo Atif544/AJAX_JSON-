@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MBSTU Department Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="home" class="page active">
+    <img src="mbstu-logo.png" alt="MBSTU Logo" class="logo">
+
+    <h1>Welcome to MBSTU Department Portal</h1>
+    <p>Your gateway to explore academic departments</p>
+
+    <div class="btn-group">
+        <button onclick="showDepartments()">See Our Departments</button>
+        <button class="exit" onclick="exitPortal()">Exit</button>
+    </div>
+</div>
+
+<div id="departments" class="page">
+    <h2>Select Your Faculty</h2>
+
+    <select onchange="loadDepartment(this.value)">
+        <option value="">-- Select Faculty --</option>
+        <option value="EG">Engineering Faculty</option>
+        <option value="LF">Life Science Faculty</option>
+        <option value="SC">Pure Science Faculty</option>
+        <option value="BBA">Bachelor of Business Administration Faculty</option>
+        <option value="AS">Arts Faculty</option>
+    </select>
+
+    <ul id="departmentList"></ul>
+
+    <button class="back" onclick="goHome()">← Back to Home</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
